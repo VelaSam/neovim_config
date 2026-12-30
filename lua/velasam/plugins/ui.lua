@@ -53,6 +53,7 @@ return {
                 { "<leader>f", group = "[F]ind" },
                 { "<leader>g", group = "[G]it" },
                 { "<leader>h", group = "[H]arpoon" },
+                { "<leader>m", group = "[M]arkdown" },
                 { "<leader>r", group = "[R]ename / Restart" },
                 { "<leader>d", group = "[D]iagnostics / Symbols" },
                 { "<leader>w", group = "[W]orkspace" },

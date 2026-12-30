@@ -4,6 +4,11 @@ return {
     lazy = false,
     build = ":TSUpdate",
     config = function()
+        -- On Windows without MSVC (cl.exe), tell tree-sitter-cli to compile with gcc
+        if vim.fn.has("win32") == 1 and vim.fn.executable("cl") == 0 and vim.fn.executable("gcc") == 1 then
+            vim.env.CC = "gcc"
+        end
+
         local parsers = {
             "bash",
             "c",
