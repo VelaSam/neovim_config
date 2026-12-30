@@ -2,4 +2,4 @@ require("velasam.options")
 
 require("velasam.lazy")
 
-require("velasam.mapppings")
+require("velasam.mappings")
